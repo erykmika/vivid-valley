@@ -26,6 +26,12 @@ Game events, including coin pickups and pursuit changes, are logged to the
 console. Being caught restarts the game. Close the window or press **Esc** to
 quit.
 
+Run the test suite with:
+
+```sh
+uv run --group dev pytest
+```
+
 
 ## TODO
 
