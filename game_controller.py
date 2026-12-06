@@ -219,11 +219,10 @@ def draw_character(screen, position, camera_x, camera_y, color):
     pygame.draw.circle(screen, (55, 45, 40), (center[0] + 4, center[1] - 2), 2)
 
 
-def draw_minimap(screen, player, enemy, coin):
+def draw_minimap(screen, player, coin):
     minimap = MINIMAP_BASE.copy()
     for position, color in (
         (coin, (255, 213, 65)),
-        (enemy, (205, 79, 74)),
         (player, (248, 205, 132)),
     ):
         center = (
@@ -416,7 +415,7 @@ class GameController:
             camera_x,
             camera_y,
         )
-        draw_minimap(screen, self.player, self.enemy, self.coin)
+        draw_minimap(screen, self.player, self.coin)
 
         pygame.draw.rect(screen, (35, 44, 49), (0, VIEW_HEIGHT, VIEW_WIDTH, HUD_HEIGHT))
         coin_status = font.render(

@@ -79,7 +79,7 @@ def test_minimap_is_half_transparent_and_top_right_aligned():
     screen = pygame.Surface((VIEW_WIDTH, HEIGHT))
     screen.fill((200, 200, 200))
 
-    draw_minimap(screen, (4, 4), (34, 3), (10, 10))
+    draw_minimap(screen, (4, 4), (10, 10))
 
     left = VIEW_WIDTH - game_controller.MAP_WIDTH * MINIMAP_TILE_SIZE - MINIMAP_MARGIN
     top = MINIMAP_MARGIN
